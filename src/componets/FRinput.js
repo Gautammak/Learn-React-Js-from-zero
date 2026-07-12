@@ -1,22 +1,22 @@
-import React, {Component}  from 'react';
+import React, { Component } from 'react';
 
-class FRinput extends Component{
-    constructor(props){
+class FRinput extends Component {
+    constructor(props) {
         super(props)
         this.state = {
-            name : ''
+            name: ''
         }
     }
 
     changeHandler = (event) => {
         this.setState({
-            name : event.target.value
+            name: event.target.value
         })
     }
-    render(){
+    render() {
         return (
             <div>
-                <input type = "text" value = {this.state.name} onChange = {this.changeHandler}/>
+                <input type="text" value={this.state.name} onChange={this.changeHandler} />
                 <h2>{this.state.name}</h2>
             </div>
         )
